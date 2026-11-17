@@ -221,3 +221,6 @@ __marimo__/
 
 # Maven / Quarkus build output
 /target/
+
+infrastructure/.env
+infrastructure/.runtime/
