@@ -231,3 +231,5 @@ gha-creds-*.json
 backups/
 *.sql
 *.dump
+
+desktop.ini
