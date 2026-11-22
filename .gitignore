@@ -227,3 +227,7 @@ infrastructure/.runtime/
 
 .gemini/
 gha-creds-*.json
+
+backups/
+*.sql
+*.dump
