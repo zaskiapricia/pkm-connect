@@ -224,3 +224,6 @@ __marimo__/
 
 infrastructure/.env
 infrastructure/.runtime/
+
+.gemini/
+gha-creds-*.json
