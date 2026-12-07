@@ -47,6 +47,9 @@ Penggunaan Argo CD mendukung pendekatan GitOps, yaitu pengelolaan deployment ber
 - (-) Ketahanan infrastruktur masih dibatasi oleh penggunaan laptop atau single-host sehingga belum dapat diklaim memiliki high availability.
 - (-) Keberadaan template Argo CD dan manifest Kubernetes belum membuktikan bahwa deployment sudah berhasil dan tersinkron.
 - (-) Deployment lokal belum dapat dianggap setara dengan lingkungan produksi.
+- (!) Konfigurasi infrastruktur, nilai default, dan kredensial yang digunakan saat ini ditujukan untuk keperluan praktikum, pengembangan, dan demonstrasi lokal PKM Connect, bukan untuk lingkungan produksi.
+- (!) Pengaturan konfigurasi lokal belum dapat dianggap memenuhi seluruh kebutuhan keamanan operasional pada lingkungan produksi.
+- (!) Sebelum digunakan pada lingkungan produksi, diperlukan penggantian kredensial default, pengamanan secrets, pembatasan akses, serta penyesuaian konfigurasi infrastruktur sesuai kebutuhan operasional.
 
 ## Bukti dan Verifikasi Lanjutan
 

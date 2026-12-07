@@ -32,6 +32,8 @@ Selain itu, Evidence 06 memperlihatkan bahwa realm `capstone`, akun mahasiswa da
 - (-) Keycloak menjadi komponen tambahan yang perlu dijalankan dan dipelihara.
 - (-) Konfigurasi role mapping pada Admin Console belum membuktikan bahwa endpoint API sudah menerapkan pembatasan akses berdasarkan role.
 - (!) Lingkungan pengembangan masih menggunakan Keycloak `start-dev` dan menampilkan peringatan temporary admin. Konfigurasi tersebut belum dapat dianggap siap untuk lingkungan produksi.
+- (!) Kredensial default, nilai konfigurasi contoh, dan pengaturan yang digunakan dalam lingkungan pengembangan saat ini hanya ditujukan untuk keperluan praktikum, pengembangan, dan demonstrasi lokal PKM Connect. Konfigurasi tersebut tidak boleh digunakan langsung pada lingkungan produksi.
+- (!) Sebelum diterapkan pada lingkungan produksi, diperlukan penggantian kredensial default, pengamanan secrets, dan penguatan konfigurasi keamanan.
 
 ## Bukti dan Verifikasi Lanjutan
 

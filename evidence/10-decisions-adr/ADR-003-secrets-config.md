@@ -29,7 +29,8 @@ Pemisahan source code dan konfigurasi membantu anggota kelompok menyiapkan lingk
 - (+) Konfigurasi aplikasi dapat dipisahkan dari source code sehingga lebih mudah disesuaikan dengan lingkungan pengembangan.
 - (+) Manifest Kubernetes dapat menggunakan ConfigMap dan Secret untuk kebutuhan konfigurasi aplikasi.
 - (-) File `.env` lokal bukan pengganti secret manager dan tidak menyediakan enkripsi maupun rotasi kredensial secara otomatis.
-- (!) File `.env.example` dan konfigurasi kelas dapat berisi nilai default atau demonstrasi yang tidak boleh digunakan sebagai kredensial produksi.
+- (!) File `.env.example`, kredensial default, dan konfigurasi yang digunakan dalam proyek ini ditujukan untuk keperluan praktikum, pengembangan, dan demonstrasi lokal PKM Connect. Nilai tersebut tidak boleh digunakan langsung pada lingkungan produksi.
+- (!) Sebelum diterapkan pada lingkungan produksi, kredensial default harus diganti dan pengelolaan secrets perlu diperkuat sesuai kebutuhan keamanan operasional.
 - (!) Kubernetes Secret tidak otomatis menjamin keamanan data. Pengaturan RBAC, akses terhadap Secret, dan perlindungan penyimpanan tetap perlu diperhatikan.
 - (!) File `.env` yang tidak sengaja masuk ke repository dapat menyebabkan kredensial terekspos dan memerlukan penanganan lebih lanjut.
 
