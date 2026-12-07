@@ -1,3 +1,4 @@
+
 name: '🔎 Gemini Review'
 
 on:
@@ -25,6 +26,7 @@ jobs:
       id-token: 'write'
       issues: 'write'
       pull-requests: 'write'
+
     steps:
       - name: 'Mint identity token'
         id: 'mint_identity_token'
@@ -40,15 +42,22 @@ jobs:
 
       - name: 'Checkout repository'
         uses: 'actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8' # ratchet:actions/checkout@v6
+
       - name: 'Clone Code Review extension'
         run: |
           env -u GIT_CONFIG_SYSTEM git clone https://github.com/gemini-cli-extensions/code-review.git /tmp/code-review
+
       - name: 'Install Code Review extension'
+        working-directory: /tmp/code-review
+        env:
+          GEMINI_CLI_TRUST_WORKSPACE: 'true'
         run: |
           npx --yes @google/gemini-cli@0.70.0 extensions install --consent /tmp/code-review </dev/null
+
       - name: 'Verify Code Review extension'
         run: |
           npx --yes @google/gemini-cli@0.70.0 extensions list
+
       - name: 'Run Gemini pull request review'
         uses: 'google-github-actions/run-gemini-cli@v0' # ratchet:exclude
         id: 'gemini_pr_review'
