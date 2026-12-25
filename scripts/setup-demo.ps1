@@ -22,6 +22,14 @@ Write-Host '== 2. Start Core Services (Gitea, Postgres, Keycloak, Registry) =='
 Write-Host '== 3. Create/Check k3d Cluster =='
 & (Join-Path $ScriptDir 'create-cluster.ps1')
 
+$argocdNs = kubectl get ns argocd -o name 2>$null
+if (-not $argocdNs) {
+  Write-Host '== 3b. Bootstrap Gitea, ArgoCD & Project =='
+  & (Join-Path $ScriptDir 'bootstrap-gitea.ps1')
+  & (Join-Path $ScriptDir 'install-argocd.ps1')
+  & (Join-Path $ScriptDir 'bootstrap-project.ps1')
+}
+
 Write-Host '== 4. Start Observability (Prometheus, Grafana) =='
 & (Join-Path $ScriptDir 'up-observability.ps1')
 
